@@ -1,34 +1,48 @@
-# 1조 말차 상세페이지 시안
-GitHub Pages 업로드용 정적 페이지입니다. 교육용 시안이며 실제 판매 및 결제 기능은 없습니다.
+<div align="center">
 
-## 올리는 방법
-1. ZIP 압축을 해제합니다.
-2. index.html, style.css, README.md, images 폴더를 저장소 최상위에 올려 덮어씁니다.
-3. 1~2분 뒤 사이트를 새로고침해 확인합니다.
-   (처음 켤 때만: Settings → Pages → Deploy from a branch → main, /(root) → Save)
+<img src="images/og.jpg" alt="말차 케이크 향 퍼퓸 워터 트리트먼트" width="100%">
 
-기존 images/07.webp는 이제 쓰지 않습니다. 저장소에 남아 있어도 페이지에는 나오지 않습니다.
+# 오늘의 머릿결에는, 말차 한 조각 🍵
 
-## 글자 고치는 곳
-새 구간은 index.html에서 글자를 바로 고치면 됩니다. "추가:"로 검색하면 찾을 수 있습니다.
+**말차 케이크 향 퍼퓸 워터 트리트먼트 상세페이지**
 
-| 구간 | 확정되면 바꿀 내용 |
-|---|---|
-| 79% 숫자 | 원문 확인 후 "(원문 확인 중)" 삭제 |
-| 성분 | 처방 확정 후 성분명과 "검토 중" 문구 |
-| 향 실험 | 시험 후 OO를 숫자로 교체하고 "시험 전" 문구 삭제 |
-| 리뷰 | 체험단 후기로 교체하고 "예시" 표시 삭제 |
-| 상품 정보, 리워드 | 용량, 구성, 가격 |
-| FAQ | 향 지속 시간, 손상모 사용 답변 |
+[![상세페이지 보기](https://img.shields.io/badge/상세페이지_보기-43591F?style=for-the-badge)](https://sudpdj124.github.io/matcha-treatment/)
 
-## 사진 바꾸는 곳
-images 폴더에 같은 이름으로 덮어씁니다. 비율이나 형식이 바뀌면 index.html의 src, width, height도 바꿉니다.
-- 01~06, 08, 10, 11.webp: 제목이나 버튼 글자가 들어간 구간 이미지
-- 07-1, 07-2, 07-3.webp: 사용법 사진 3장 (720×480, 글자는 HTML)
-- 09.webp: 머릿결 사진 (글자는 HTML)
-- og.jpg: 카톡 미리보기 사진 (1200×630)
+</div>
 
-11의 구매 버튼은 사진 속 버튼 위에 링크를 겹친 것입니다. 버튼 위치가 달라지면 style.css의 `.cta a` 위치도 맞춥니다.
-저장소 주소가 바뀌면 index.html의 og:url, og:image 주소도 바꿉니다.
+<br>
 
-모든 사진은 AI 촬영 시안입니다. 용기 라벨과 용량, 제품 정보, 사용법, 사용 전후 결과는 최종 확인 후 수정해야 합니다.
+## 🍰 콘셉트
+
+향수 고르듯, 트리트먼트도 향으로 고른다면?<br>
+쌉싸름한 말차에 폭신한 크림 한 겹을 더한 디저트 향 헤어 케어입니다.
+
+| TOP | MIDDLE | BASE |
+|:---:|:---:|:---:|
+| 베르가못 · 그린 리프 · 페티그레인 | 말차 · 무가당 밀크 어코드 · 카다멈 | 시더우드 · 베티버 · 화이트 머스크 |
+
+<br>
+
+## 📸 미리보기
+
+| 첫 화면 | 말차 향 | 모델 화보 | 마무리 |
+|:---:|:---:|:---:|:---:|
+| <img src="images/01.webp" width="200"> | <img src="images/03.webp" width="200"> | <img src="images/04.webp" width="200"> | <img src="images/11.webp" width="200"> |
+
+<br>
+
+## 🎨 컬러
+
+![피스타치오 그린](https://img.shields.io/badge/피스타치오_그린-8AAC76?style=flat-square)
+![버터 옐로우](https://img.shields.io/badge/버터_옐로우-FFFFB0?style=flat-square)
+![뮤트 로즈](https://img.shields.io/badge/뮤트_로즈-E5B3C2?style=flat-square)
+
+`#Sweet` `#Dessert` `#Lovely`
+
+<br>
+
+---
+
+<div align="center">
+<sub>1조 · 교육용 시안 · AI 연출 이미지 · 실제 판매하지 않습니다</sub>
+</div>
