@@ -1,1 +1,136 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f2eb;color:#43591f;font-family:system-ui,"Malgun Gothic",sans-serif}main{max-width:780px;margin:0 auto;background:#fff9ec;box-shadow:0 0 48px #3c482015} .notice{margin:0;padding:12px 16px;text-align:center;font-size:13px;line-height:1.55;background:#e4e9d9;color:#43591f;word-break:keep-all}section{margin:0;padding:0;line-height:0}img{display:block;width:100%;height:auto;margin:0;padding:0;border:0}footer{font-size:13px;line-height:1.7;padding:22px;text-align:center;background:#fff9ec;color:#536446}footer a{color:inherit;text-underline-offset:4px} @media(max-width:780px){main{box-shadow:none} .notice{font-size:12px;padding:10px 12px}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{
+  --green:#43591f; --green-soft:#66743f; --cream:#fff9ec; --butter:#ffffb0;
+  --pistachio:#e4e9d9; --pink:#f3d9de; --blush:#fae6e0; --line:#d9dfc4;
+  --serif:"Gowun Batang","Nanum Myeongjo",serif;
+  --sans:"Noto Sans KR",system-ui,"Malgun Gothic",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#f6f2eb;color:var(--green);font-family:var(--sans);word-break:keep-all;overflow-wrap:break-word}
+main{max-width:780px;margin:0 auto;background:var(--cream);box-shadow:0 0 48px #3c482015}
+img{display:block;width:100%;height:auto}
+.notice{margin:0;padding:12px 16px;text-align:center;font-size:13px;line-height:1.55;background:var(--pistachio)}
+
+/* 글자 구간 공통 */
+.text{position:relative;padding:72px 56px;text-align:center;font-size:18px;line-height:1.7;background:var(--bg,var(--cream))}
+.text h2{margin:0;font:700 38px/1.4 var(--serif);letter-spacing:-.02em}
+.text h3{margin:0;font:700 22px/1.4 var(--serif)}
+.text p{margin:0}
+.text ul,.text ol,.text dl,.text dd{margin:0;padding:0;list-style:none}
+.text .lead{margin-top:14px}
+.text .source{margin-top:18px;font-size:14px;color:var(--green-soft)}
+.text .status{display:inline-block;margin-top:26px;padding:8px 18px;border-radius:24px;background:var(--butter);font-size:15px;line-height:1.5;text-wrap:balance}
+.pink{--bg:var(--pink)}
+.blush{--bg:var(--blush)}
+
+/* 사진 아래에서 시작하는 구간의 크림색 물결 */
+.wave::before,.pink::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:20px;margin-bottom:-1px;
+  background:radial-gradient(circle at 50% 100%,var(--bg,var(--cream)) 19.5px,transparent 20px) 50% 100%/40px 20px repeat-x}
+
+/* 79% */
+#number{padding-top:48px}
+#number .lead{margin:0;font-size:20px}
+.big{font:700 150px/1.1 var(--serif);letter-spacing:-.04em}
+.big span{font-size:.5em}
+#number h2{margin-top:8px;font-size:32px}
+
+/* 향 노트 */
+.notes{margin-top:36px!important;border-top:1px solid var(--line)}
+.notes div{display:grid;grid-template-columns:130px 1fr;align-items:center;padding:22px 8px;border-bottom:1px solid var(--line);text-align:left}
+.notes dt{font:700 19px/1.3 var(--serif)}
+.notes small{display:block;font:400 14px/1.5 var(--sans);color:var(--green-soft)}
+
+/* 성분 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px!important}
+.cards li{padding:28px 16px;border-radius:24px;background:var(--pistachio)}
+.cards p{margin-top:8px;font-size:16px;line-height:1.6}
+.for{margin-top:52px}
+.for ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.for li{padding:9px 20px;border:1px solid var(--green);border-radius:24px;font-size:16px}
+
+/* 07 사용법 */
+.steps ol{display:grid;gap:28px;margin-top:36px}
+.steps li{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;text-align:left}
+.steps img{border-radius:28px}
+.steps b{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--butter);font:700 19px/1 var(--serif)}
+.steps p{margin-top:10px}
+
+/* 향 실험 */
+.test{width:100%;margin-top:32px;border-collapse:separate;border-spacing:10px;table-layout:fixed;font-size:17px}
+.test thead td,.test tbody th{width:24%}
+.test th{font-weight:500;line-height:1.4}
+.test tbody th{text-align:left}
+.test td span{display:block;padding:10px 0;border:1.5px dashed #a9b28c;border-radius:14px;font:700 20px/1.3 var(--serif)}
+.test .ours span{border-color:var(--green);background:var(--pistachio)}
+
+/* 09 사진 위 제목 */
+.photo-title{position:relative}
+.photo-title h2{position:absolute;top:2.6%;left:0;right:0;margin:0;text-align:center;font:700 min(7.6vw,59px)/1.25 var(--serif);letter-spacing:-.02em;text-shadow:0 0 18px #fffaf0,0 0 36px #fffaf0}
+.photo-title small{display:block;font-size:.5em;font-weight:700;letter-spacing:0}
+
+/* 리뷰 예시 */
+.reviews{display:grid;gap:12px;margin-top:32px!important;text-align:left}
+.reviews li{display:flex;gap:14px;align-items:flex-start;padding:20px 22px;border-radius:22px;background:#fff;border:1px solid var(--line)}
+.reviews li:nth-child(even){background:var(--butter);border-color:#ecebc0}
+.reviews span{flex:none;margin-top:3px;padding:2px 10px;border-radius:12px;background:var(--green);color:var(--cream);font-size:13px;line-height:1.6}
+
+/* 만든 이야기 */
+#story{margin-top:20px}
+#story h2{margin-bottom:22px}
+#story p+p{margin-top:16px}
+
+/* 상품 정보, FAQ */
+#product:focus{outline:none}
+.info{margin-top:24px!important;border-top:1px solid #dcbfb5;text-align:left}
+.info div{display:grid;grid-template-columns:120px 1fr;padding:15px 8px;border-bottom:1px solid #dcbfb5}
+.info dt{font-weight:700}
+.text .sub{margin-top:44px}
+details{border-bottom:1px solid var(--line);text-align:left}
+#faq h2{margin-bottom:24px}
+summary{display:flex;justify-content:space-between;gap:16px;padding:20px 8px;font-weight:700;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px/1.1 var(--sans)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 8px 22px}
+
+/* 11 구매 버튼: 사진 속 버튼 위에 겹친 링크 */
+.cta{position:relative}
+.cta a{position:absolute;left:28%;top:88.6%;width:44%;height:7%;border-radius:40px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+
+footer{padding:22px;text-align:center;font-size:13px;line-height:1.7;color:#536446}
+footer a{color:inherit;text-underline-offset:4px}
+
+@media(max-width:780px){
+  main{box-shadow:none}
+  .notice{font-size:12px;padding:10px 12px}
+}
+@media(max-width:600px){
+  .text{padding:52px 22px;font-size:16px}
+  .text h2{font-size:27px}
+  .text h3{font-size:19px}
+  .text .source{font-size:13px}
+  .text .status{font-size:14px}
+  #number{padding-top:34px}
+  #number .lead{font-size:17px}
+  #number h2{font-size:24px}
+  .big{font-size:108px}
+  .notes div{grid-template-columns:92px 1fr;padding:18px 2px}
+  .notes dt{font-size:17px}
+  .notes small{font-size:13px}
+  .cards{grid-template-columns:1fr;gap:10px}
+  .cards li{padding:20px 16px}
+  .cards p{margin-top:4px;font-size:15px}
+  .for li{font-size:15px}
+  .steps ol{gap:20px}
+  .steps li{gap:16px}
+  .steps img{border-radius:20px}
+  .steps b{width:38px;height:38px;font-size:16px}
+  .test{border-spacing:6px;font-size:14px}
+  .test td span{font-size:17px}
+  .reviews li{padding:16px}
+  .info div{grid-template-columns:88px 1fr;padding:13px 2px}
+  summary{padding:17px 2px}
+  details p{padding:0 2px 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
