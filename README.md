@@ -1,48 +1,27 @@
-<div align="center">
+# 말차 워터 트리트먼트 상세페이지 시안
+GitHub Pages: 이 압축 파일을 풀고 index.html과 images 폴더를 저장소 main 브랜치의 루트에 올리세요. Settings → Pages → main / (root) 설정 유지.
+사진 교체: 같은 파일명으로 images 안 파일을 교체하면 됩니다. index.html의 사진 크기(width, height)는 실제 교체 사진의 크기에 맞춰 수정하세요. 카피와 CSS는 index.html에서 편집합니다.
 
-<img src="images/og.jpg" alt="말차 케이크 향 퍼퓸 워터 트리트먼트" width="100%">
+- images/cut09.webp ← 컷09_비포애프터.webp
+- images/cut06.webp ← 컷06_모델과본품.webp
+- images/cut03.webp ← 컷03_디저트와본품.webp
+- images/cut08.webp ← 컷08_머리끝에붓기.webp
+- images/cut07.webp ← 컷07_커튼디저트테이블.webp
+- images/cut10-1.webp ← 컷10-1_물기짜기.webp
+- images/cut01.webp ← 컷01_디저트와원료.webp
+- images/cut02.webp ← 컷02_워터제형.webp
+- images/cut11.webp ← 컷11_고데기.webp
+- images/cut10-2.webp ← 컷10-2_노즐로바르기.webp
+- images/cut10-3.webp ← 컷10-3_헹구기.webp
+- images/cut04.webp ← 컷04_제품단독.webp
+- images/cut05.webp ← 컷05_케이크상자.webp
+- images/scent-model.webp ← 추가1_향수와머리끝.webp
+- images/hair.webp ← 추가3_머릿결.webp
+- images/ingredients.webp ← 01_모발과성분.webp
+- images/graph.png ← 02_향지속그래프.png
+- images/notes.webp ← 03_향노트.webp
+- images/survey.png ← 04_소비자79퍼센트.png
+- images/technology.webp ← 05_잔향기술.webp
+- images/microscope.webp ← 06_현미경사진_자리.webp
 
-# 오늘의 머릿결에는, 말차 한 조각 🍵
-
-**말차 케이크 향 퍼퓸 워터 트리트먼트 상세페이지**
-
-[![상세페이지 보기](https://img.shields.io/badge/상세페이지_보기-43591F?style=for-the-badge)](https://sudpdj124.github.io/matcha-treatment/)
-
-</div>
-
-<br>
-
-## 🍰 콘셉트
-
-향수 고르듯, 트리트먼트도 향으로 고른다면?<br>
-쌉싸름한 말차에 폭신한 크림 한 겹을 더한 디저트 향 헤어 케어입니다.
-
-| TOP | MIDDLE | BASE |
-|:---:|:---:|:---:|
-| 베르가못 · 그린 리프 · 페티그레인 | 말차 · 무가당 밀크 어코드 · 카다멈 | 시더우드 · 베티버 · 화이트 머스크 |
-
-<br>
-
-## 📸 미리보기
-
-| 첫 화면 | 말차 향 | 모델 화보 | 마무리 |
-|:---:|:---:|:---:|:---:|
-| <img src="images/01.webp" width="200"> | <img src="images/03.webp" width="200"> | <img src="images/04.webp" width="200"> | <img src="images/11.webp" width="200"> |
-
-<br>
-
-## 🎨 컬러
-
-![피스타치오 그린](https://img.shields.io/badge/피스타치오_그린-8AAC76?style=flat-square)
-![버터 옐로우](https://img.shields.io/badge/버터_옐로우-FFFFB0?style=flat-square)
-![뮤트 로즈](https://img.shields.io/badge/뮤트_로즈-E5B3C2?style=flat-square)
-
-`#Sweet` `#Dessert` `#Lovely`
-
-<br>
-
----
-
-<div align="center">
-<sub>1조 · 교육용 시안 · AI 연출 이미지 · 실제 판매하지 않습니다</sub>
-</div>
+검증 전 자료: 79%는 원문 확인 후, 향 지속 그래프와 현미경 사진 및 비포애프터는 실제 시험 후 교체. 상품 정보와 구매 링크는 확정 후 반영. 그래픽의 문구는 공급받은 파일에 포함돼 있어 해당 원본을 교체합니다.
